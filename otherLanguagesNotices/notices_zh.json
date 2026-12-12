@@ -1,0 +1,36 @@
+[
+  {
+    "id": "notice_finally_wait_over_v3",
+    "title": "终于，等待结束了！",
+    "tag": "公告",
+    "imp": true,
+    "message": "好久不见，我亲爱又可爱的小白菜们🥬！\n\n距离上次更新已经过去两个多月了。我一直在全力打造一系列全新的 **Premium 高级功能** 和应用内购买。本来计划在生日前发布——但大学课程和考试真的太考验时间管理了！\n\n新版本将在几天内上线，为了庆祝，我将送出**限量一次性兑换码**，让大家**免费解锁 Premium**。\n\n**获取兑换码步骤：**\n1. 在 Instagram 关注 **@digitalstickynotes.app**。\n2. 留意即将发布的 **Reel**，按简单步骤即可领取。\n\n爱你们！💛\n— rawalmond",
+    "link": {
+      "text": "在 Instagram 上关注",
+      "url": "https://www.instagram.com/digitalstickynotes.app/"
+    },
+    "date": "13/12/2026",
+    "timestamp": 1797106602000
+  },
+  {
+    "id": "notice_my_dear_cabbages_203112",
+    "title": "我亲爱的白菜们！ 🥬",
+    "tag": "Community",
+    "imp": true,
+    "message": "我，拉瓦尔蒙德，需要你的帮助！\n\n如果您喜欢该应用程序，请花 10 秒钟留下诚实的**评论**。这真的很有帮助！\n\n如果您有任何想法、请求或想法，请随时在 **设置 ➔ 反馈** 中告诉我。\n\n谢谢你！ 💛\n— 拉瓦尔蒙德",
+    "link": {
+      "text": "Google Play 上的评论",
+      "url": "https://play.google.com/store/apps/details?id=com.rawalmond.stickynotes"
+    },
+    "date": "10/10/2026",
+    "timestamp": 1791610203112
+  },
+  {
+    "id": "notice_v2_7_5_updates",
+    "title": "2.7.5 版本更新",
+    "date": "03/10/2026",
+    "tag": "Feature",
+    "message": "• 现在您可以在应用内接收更新通知啦！就像这样。\n• 设置中新增了**发送反馈**按钮。\n• 欢迎加入我们的 [Reddit 社区](https://www.reddit.com/r/DigitalStickyNotesApp/)！\n• 现在删除的便签会在回收站中保留一段时间，安全无忧。",
+    "timestamp": 1790999400000
+  }
+]

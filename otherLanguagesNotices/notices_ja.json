@@ -1,0 +1,36 @@
+[
+  {
+    "id": "notice_finally_wait_over_v3",
+    "title": "ついに、お待たせしました！",
+    "tag": "お知らせ",
+    "imp": true,
+    "message": "お久しぶりです、愛おしいキャベツのみんな🥬！\n\n前回のアップデートから2か月以上が経ちました。新しい**プレミアム機能**とアプリ内課金の開発に全力で取り組んでいました。誕生日までに仕上げる予定でしたが、大学と試験で時間管理が大変でした！\n\n数日以内にアップデートを公開します。記念に**無料でプレミアム**を解放できる**数量限定の1回限りプロモコード**を配布します。\n\n**コードの入手方法：**\n1. Instagramで **@digitalstickynotes.app** をフォロー。\n2. 受け取り手順を紹介する近日公開の **Reel** をチェック。\n\nみんな大好きです！💛\n— rawalmond",
+    "link": {
+      "text": "Instagramでフォロー",
+      "url": "https://www.instagram.com/digitalstickynotes.app/"
+    },
+    "date": "13/12/2026",
+    "timestamp": 1797106602000
+  },
+  {
+    "id": "notice_my_dear_cabbages_203112",
+    "title": "親愛なるキャベツたち！ 🥬",
+    "tag": "Community",
+    "imp": true,
+    "message": "私、生アーモンド、あなたのお願いが必要です！\n\nこのアプリが気に入っていただけましたら、10 秒以内に正直な **レビュー** を残してください。本当に助かります！\n\nアイデア、リクエスト、考えがある場合は、**設定 ➔ フィードバック** でいつでも教えてください。\n\nありがとう！ 💛\n— 生アーモンド",
+    "link": {
+      "text": "Google Play でのレビュー",
+      "url": "https://play.google.com/store/apps/details?id=com.rawalmond.stickynotes"
+    },
+    "date": "10/10/2026",
+    "timestamp": 1791610203112
+  },
+  {
+    "id": "notice_v2_7_5_updates",
+    "title": "2.7.5 アップデート",
+    "date": "03/10/2026",
+    "tag": "Feature",
+    "message": "• アプリ内で最新情報を受け取れるようになりました！このように。\n• 設定に**フィードバックを送信**ボタンを追加しました。\n• [Reddit コミュニティ](https://www.reddit.com/r/DigitalStickyNotesApp/)に参加しましょう！\n• 削除したメモはゴミ箱で一定期間安全に保護されます。",
+    "timestamp": 1790999400000
+  }
+]
